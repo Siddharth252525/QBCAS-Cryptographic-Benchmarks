@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+.env
+*.pem
+*.key
+results/previously_running_containers.txt
+results/repeat_running_containers.txt

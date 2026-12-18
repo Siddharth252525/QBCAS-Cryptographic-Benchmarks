@@ -1,0 +1,9 @@
+{
+    "status": "completed",
+    "mode": "final",
+    "operations": 9,
+    "warmup_executions": 90,
+    "measured_executions": 450,
+    "gaussian_setup_excluded": true,
+    "arithmetic_input_preparation_excluded": true
+}

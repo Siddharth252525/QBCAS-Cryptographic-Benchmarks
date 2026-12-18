@@ -1,0 +1,21 @@
+test_01_hash (test_primitives.TestPrimitives.test_01_hash) ... ok
+test_02_random_element (test_primitives.TestPrimitives.test_02_random_element) ... ok
+test_03_uniform_vector (test_primitives.TestPrimitives.test_03_uniform_vector) ... ok
+test_04_matrix_rank (test_primitives.TestPrimitives.test_04_matrix_rank) ... ok
+test_05_matrix_generation (test_primitives.TestPrimitives.test_05_matrix_generation) ... ok
+test_06_matrix_vector_product (test_primitives.TestPrimitives.test_06_matrix_vector_product) ... ok
+test_07_transposed_product (test_primitives.TestPrimitives.test_07_transposed_product) ... ok
+test_08_inner_product (test_primitives.TestPrimitives.test_08_inner_product) ... ok
+test_09_norm_verification (test_primitives.TestPrimitives.test_09_norm_verification) ... ok
+test_10_gaussian_sampler (test_primitives.TestPrimitives.test_10_gaussian_sampler) ... ok
+test_11_lattice_gaussian (test_primitives.TestPrimitives.test_11_lattice_gaussian) ... ok
+test_12_transpose_identity (test_primitives.TestPrimitives.test_12_transpose_identity) ... ok
+test_13_large_integer_arithmetic (test_primitives.TestPrimitives.test_13_large_integer_arithmetic) ... ok
+test_14_invalid_dimensions (test_primitives.TestPrimitives.test_14_invalid_dimensions) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.297s
+
+OK
+
+Gaussian sanity check: mean=-0.003900, std=3.198698

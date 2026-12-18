@@ -1,0 +1,6 @@
+pycryptodomex==3.20.0
+psutil==5.9.8
+sympy==1.12
+mpmath==1.2.1
+matplotlib==3.6.3
+numpy==1.26.4

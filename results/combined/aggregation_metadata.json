@@ -1,0 +1,16 @@
+{
+    "runs": 3,
+    "operations": 9,
+    "measurements_per_operation": 150,
+    "total_measured_executions": 1350,
+    "total_warmup_executions": 270,
+    "total_raw_records": 1620,
+    "pilot_included": false,
+    "outliers_removed": false,
+    "standard_deviation": "sample SD",
+    "source_directories": [
+        "final_20261218T120003_489144Z",
+        "final_20261218T120444_711331Z",
+        "final_20261218T120646_777698Z"
+    ]
+}

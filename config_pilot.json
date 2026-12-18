@@ -1,0 +1,19 @@
+{
+    "n": 128,
+    "m": 256,
+    "p": "1461501637330902918203684832716283019655932542929",
+    "p_bits": 160,
+    "sigma": "3.2",
+    "beta_sig": "64",
+    "hash_algorithm": "sha512",
+    "hash_input_encoding": "raw_bytes",
+    "hash_input_bytes": 256,
+    "gaussian_convention": "standard",
+    "gaussian_precision_bits": 128,
+    "warmup_iterations": 10,
+    "measured_iterations": 50,
+    "platform_label": "Laptop - Virtualized Ubuntu",
+    "benchmark_workers": 1,
+    "parameter_status": "experimental_pilot_only",
+    "security_validated": false
+}

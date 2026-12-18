@@ -1,0 +1,9 @@
+{
+    "status": "completed",
+    "mode": "pilot",
+    "operations": 9,
+    "warmup_executions": 18,
+    "measured_executions": 27,
+    "gaussian_setup_excluded": true,
+    "arithmetic_input_preparation_excluded": true
+}

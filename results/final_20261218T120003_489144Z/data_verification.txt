@@ -1,0 +1,15 @@
+===== FINAL DATA VERIFICATION =====
+hash_digest: PASS | CV=94.47%
+random_element: PASS | CV=28.70%
+matrix_generation: PASS | CV=40.31%
+uniform_vector: PASS | CV=17.39%
+discrete_gaussian_vector: PASS | CV=47.00%
+matrix_vector_product: PASS | CV=19.18%
+transposed_matrix_vector_product: PASS | CV=18.15%
+inner_product: PASS | CV=6.33%
+norm_verification: PASS | CV=45.83%
+
+Total executions: 540
+Warmup executions: 90
+Measured executions: 450
+ALL FINAL DATA CHECKS PASSED

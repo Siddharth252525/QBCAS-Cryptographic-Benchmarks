@@ -1,0 +1,30 @@
+{
+    "n": 128,
+    "m": 256,
+    "p": "1461501637330902918203684832716283019655932542929",
+    "p_bits": 160,
+    "sigma": "3.2",
+    "beta_sig": "64",
+    "hash_algorithm": "sha512",
+    "hash_input_encoding": "raw_bytes",
+    "hash_input_bytes": 256,
+    "gaussian_convention": "standard",
+    "gaussian_precision_bits": 128,
+    "warmup_iterations": 10,
+    "measured_iterations": 50,
+    "platform_label": "Laptop - Virtualized Ubuntu",
+    "benchmark_workers": 1,
+    "parameter_status": "independent_primitive_benchmark",
+    "security_validated": false,
+    "original_parameters_recovered": false,
+    "benchmark_scope": "primitive_level_only",
+    "parameter_justification": {
+        "n": "Manuscript dimension",
+        "m": "Rectangular baseline with m = 2n",
+        "p": "Largest prime below 2^160",
+        "sigma": "Selected experimental sampling parameter",
+        "beta_sig": "Experimental norm threshold only",
+        "hash_algorithm": "SHA-512 for 64-byte digest",
+        "hash_input_bytes": "Selected fixed 256-byte workload"
+    }
+}

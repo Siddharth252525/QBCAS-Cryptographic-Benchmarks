@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\centering
+\caption{Measured primitive-level execution costs on a virtualized laptop using an independent experimental parameter configuration.}
+\label{tab:primitive_benchmarks}
+\begin{tabular}{lrrrr}
+\hline
+Cryptographic primitive & Samples & Mean (ms) & SD (ms) & Median (ms) \\
+\hline
+Hash digest & 150 & 0.001924 & 0.001458 & 0.001590 \\
+Random element generation & 150 & 0.002190 & 0.010740 & 0.001244 \\
+Full-rank matrix generation & 150 & 1027.582950 & 398.080660 & 854.322737 \\
+Uniform vector generation & 150 & 0.309689 & 0.098633 & 0.319485 \\
+Discrete Gaussian sampling & 150 & 0.332485 & 0.441415 & 0.238204 \\
+Matrix-vector product & 150 & 6.014426 & 1.209320 & 5.408990 \\
+Transposed matrix-vector product & 150 & 6.670050 & 1.688391 & 6.068205 \\
+Inner product & 150 & 0.053295 & 0.019079 & 0.054078 \\
+Norm verification & 150 & 0.048259 & 0.016670 & 0.042778 \\
+\hline
+\end{tabular}
+\end{table*}
