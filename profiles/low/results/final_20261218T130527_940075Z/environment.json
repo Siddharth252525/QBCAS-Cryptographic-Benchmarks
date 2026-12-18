@@ -1,0 +1,42 @@
+{
+    "timestamp_utc": "2026-12-18T13:05:27.941012+00:00",
+    "platform_label": "Low-resource Docker profile",
+    "platform": "Linux-6.14.0-36-generic-x86_64-with-glibc2.39",
+    "os": {
+        "NAME": "Ubuntu",
+        "ID": "ubuntu",
+        "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+        "VERSION_ID": "24.04",
+        "VERSION": "24.04.5 LTS (Noble Numbat)",
+        "VERSION_CODENAME": "noble",
+        "ID_LIKE": "debian",
+        "HOME_URL": "https://www.ubuntu.com/",
+        "SUPPORT_URL": "https://help.ubuntu.com/",
+        "BUG_REPORT_URL": "https://bugs.launchpad.net/ubuntu/",
+        "PRIVACY_POLICY_URL": "https://www.ubuntu.com/legal/terms-and-policies/privacy-policy",
+        "UBUNTU_CODENAME": "noble",
+        "LOGO": "ubuntu-logo"
+    },
+    "architecture": "x86_64",
+    "cpu_model": "Intel(R) Core(TM) Ultra 7 155H",
+    "logical_cpu_count": 4,
+    "visible_physical_cpu_count": 4,
+    "ram_bytes": 8128401408,
+    "ram_available_bytes": 6556647424,
+    "swap_bytes": 4294963200,
+    "python_version": "3.12.3 (main, Dec 15 2026, 18:28:39) [GCC 13.3.0]",
+    "openssl_version": "OpenSSL 3.0.13 30 Jan 2024",
+    "pycryptodome_version": "3.20.0",
+    "sympy_version": "1.12",
+    "mpmath_version": "1.2.1",
+    "psutil_version": "5.9.8",
+    "timer": "time.perf_counter_ns",
+    "timer_resolution_seconds": 1e-09,
+    "workers": 1,
+    "virtualized_environment": true,
+    "load_average": [
+        0.20166015625,
+        0.2265625,
+        0.44921875
+    ]
+}

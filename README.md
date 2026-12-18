@@ -186,3 +186,68 @@ may require compatible package builds.
 
 Actual timings depend on hardware, operating
 system, virtualization and system workload.
+
+---
+
+## Extended three-profile resource evaluation
+
+The original laptop benchmark has been extended
+with two resource-constrained Docker profiles.
+
+| Profile | CPU | RAM | Measurements |
+|---|---|---|---:|
+| Low-resource Docker | 0.5 vCPU quota | 512 MiB | 1350 |
+| Medium-resource Docker | 1 vCPU quota | 2 GiB | 1350 |
+| Laptop VM baseline | 4 visible vCPUs | 7.57 GiB | 1350 |
+| Total | | | 4050 |
+
+The extended dataset contains 4,860 final raw
+records, including 810 warm-up executions.
+
+All nine final runs passed comparative data
+verification. No outliers were removed.
+
+### Comparative results
+
+- [Master raw dataset](results/comparative/master_raw_results.csv)
+- [Master statistical summary](results/comparative/master_summary_results.csv)
+- [Figure 3(b) LaTeX table](results/comparative/figure3b_comparative_table.tex)
+- [Experimental methodology](documentation/resource_profile_evaluation.md)
+
+### Figure 3(b): Mean execution costs
+
+![Mean comparison](results/comparative/figures/figure3b_comparative_mean.png)
+
+### Median and interquartile range
+
+![Median comparison](results/comparative/figures/comparative_median_iqr.png)
+
+### Execution-time distributions
+
+![Timing distributions](results/comparative/figures/comparative_timing_distributions.png)
+
+### Reproduction
+
+Build the dedicated benchmark image:
+
+    docker build -t qbcas-benchmark:1.0 -f docker/Dockerfile .
+
+Run a resource-profile benchmark in a separate
+working copy to preserve the archived results:
+
+    bash docker/run_profile.sh low final
+    bash docker/run_profile.sh medium final
+
+Each command performs one final run. Three runs per
+profile are required for the comparative analysis.
+
+Regenerate the comparative artifacts from archived data:
+
+    python3 compare_profiles.py
+    python3 generate_comparative_figures.py
+    python3 generate_comparative_table.py
+
+All three profiles share the same physical laptop.
+These are measured resource-profile comparisons,
+not independent Raspberry Pi, HPC or desktop
+hardware measurements.

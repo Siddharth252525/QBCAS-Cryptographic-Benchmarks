@@ -1,0 +1,48 @@
+[
+    {
+        "Id": "sha256:f88f63d908d8de61c4831a6437131831946179a032714340ef295bdceb8539b5",
+        "RepoTags": [
+            "qbcas-benchmark:1.0"
+        ],
+        "RepoDigests": [
+            "qbcas-benchmark@sha256:f88f63d908d8de61c4831a6437131831946179a032714340ef295bdceb8539b5"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-12-18T18:20:02.46916942+05:30",
+        "Config": {
+            "Env": [
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "DEBIAN_FRONTEND=noninteractive",
+                "PYTHONUNBUFFERED=1"
+            ],
+            "Cmd": [
+                "python3",
+                "--version"
+            ],
+            "WorkingDir": "/benchmark",
+            "Labels": {
+                "org.opencontainers.image.version": "24.04"
+            },
+            "ArgsEscaped": true
+        },
+        "Architecture": "amd64",
+        "Os": "linux",
+        "Size": 104226184,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:855889d32447ce372fa8c98ee62f260af318983a1580b4470812cfb1e5a75124",
+                "sha256:108a24a56f039e7404ad819de395b3e49aca852f0efa08610c4cd0b66dc77972",
+                "sha256:1334e8845858566fc0e7163de85f91e4af60a60014ffd8df13eaaf1e6eb76663"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-12-18T12:50:17.858222789Z"
+        },
+        "Descriptor": {
+            "mediaType": "application/vnd.oci.image.index.v1+json",
+            "digest": "sha256:f88f63d908d8de61c4831a6437131831946179a032714340ef295bdceb8539b5",
+            "size": 855
+        }
+    }
+]

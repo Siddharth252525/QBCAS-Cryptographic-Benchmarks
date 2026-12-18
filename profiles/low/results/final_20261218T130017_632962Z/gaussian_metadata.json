@@ -1,0 +1,11 @@
+{
+    "sampler": "Discrete Gaussian CDT",
+    "sigma": "3.2",
+    "convention": "standard",
+    "precision_bits": 128,
+    "support_radius": 48,
+    "table_entries": 97,
+    "constant_time": false,
+    "finite_precision": true,
+    "setup_time_ns": 32015855
+}

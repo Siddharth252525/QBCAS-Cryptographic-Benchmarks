@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering
+\caption{Measured primitive execution costs across three resource profiles on the same physical laptop. Values are mean $\pm$ sample standard deviation in milliseconds, with 150 measurements per primitive per profile.}
+\label{tab:comparative_primitive_costs}
+\small
+\begin{tabular}{lccc}
+\hline
+Primitive & Low-resource & Medium-resource & Laptop baseline \\
+\hline
+Hash computation & $0.007088 \pm 0.033922$ & $0.006884 \pm 0.054857$ & $0.001924 \pm 0.001458$ \\
+Random element & $0.004601 \pm 0.020876$ & $0.003449 \pm 0.017778$ & $0.002190 \pm 0.010740$ \\
+Full-rank matrix generation & $2426.512597 \pm 1274.462630$ & $1426.330431 \pm 901.335664$ & $1027.582950 \pm 398.080660$ \\
+Uniform random vector & $0.845908 \pm 4.891988$ & $0.566305 \pm 0.726862$ & $0.309689 \pm 0.098633$ \\
+Discrete Gaussian sampling & $0.380519 \pm 0.257213$ & $0.540144 \pm 0.986101$ & $0.332485 \pm 0.441415$ \\
+Matrix-vector product & $11.779339 \pm 17.519933$ & $16.306204 \pm 72.857105$ & $6.014426 \pm 1.209320$ \\
+Transposed matrix-vector product & $12.833703 \pm 17.812288$ & $12.466700 \pm 24.126894$ & $6.670050 \pm 1.688391$ \\
+Inner product & $0.057976 \pm 0.047696$ & $0.084009 \pm 0.124094$ & $0.053295 \pm 0.019079$ \\
+Norm verification & $1.102254 \pm 9.639787$ & $0.093575 \pm 0.203215$ & $0.048259 \pm 0.016670$ \\
+\hline
+\end{tabular}
+\end{table*}
